@@ -13,7 +13,7 @@ export const fetchStocks = async (query?: string): Promise<Stock[]> => {
   try {
     let url = BASE_URL;
     if (query) {
-      url += `?q=${encodeURIComponent(query)}`;
+      url += `?search=${encodeURIComponent(query)}`;
     }
     
     const response = await fetch(url);
