@@ -1,0 +1,5 @@
+{
+  "name": "StockPulse",
+  "description": "A modern stock dashboard application featuring real-time data visualization, search functionality, and detailed stock analysis.",
+  "requestFramePermissions": []
+}
